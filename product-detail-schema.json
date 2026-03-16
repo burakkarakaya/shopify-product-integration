@@ -1,0 +1,73 @@
+{
+  "metafields": [
+    {
+      "key": "on_technical_specs",
+      "name": "Technical Specs",
+      "type": "json",
+      "description": "Product technical specifications (weight, dimensions, warranty, etc.)",
+      "useAsCollectionCondition": false,
+      "valueSchema": {
+        "product_weight": "string",
+        "package_dimensions": "string",
+        "max_capacity": "string",
+        "front_wheel": "string",
+        "safety_belt": "string",
+        "warranty": "string",
+        "certifications": "string"
+      }
+    },
+    {
+      "key": "on_features_list",
+      "name": "Features List",
+      "type": "list.single_line_text_field",
+      "description": "Product features for filtering and display",
+      "useAsCollectionCondition": true
+    },
+    {
+      "key": "on_badges",
+      "name": "Badges",
+      "type": "list.single_line_text_field",
+      "description": "Product badges (e.g. NEW, LIMITED STOCK)",
+      "useAsCollectionCondition": true
+    },
+    {
+      "key": "on_trust_badges",
+      "name": "Trust Badges",
+      "type": "list.single_line_text_field",
+      "description": "Trust badges (certifications, shipping, returns)",
+      "useAsCollectionCondition": false
+    },
+    {
+      "key": "on_quick_tags",
+      "name": "Quick Tags",
+      "type": "list.single_line_text_field",
+      "description": "Quick filter tags with emoji",
+      "useAsCollectionCondition": true
+    },
+    {
+      "key": "on_colors",
+      "name": "Colors",
+      "type": "list.single_line_text_field",
+      "description": "Available color variants for filtering",
+      "useAsCollectionCondition": true
+    },
+    {
+      "key": "on_brand",
+      "name": "Brand Display",
+      "type": "single_line_text_field",
+      "description": "Brand display text (e.g. PRAVA® — Since 1983)",
+      "useAsCollectionCondition": true
+    }
+  ],
+  "valueMapping": {
+    "technical_specs": {
+      "urun_agirligi": "product_weight",
+      "koli_olcusu": "package_dimensions",
+      "maks_tasima": "max_capacity",
+      "on_tekerlek": "front_wheel",
+      "emniyet_kemeri": "safety_belt",
+      "garanti": "warranty",
+      "sertifikalar": "certifications"
+    }
+  }
+}

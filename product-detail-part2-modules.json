@@ -1,0 +1,50 @@
+{
+  "modules": {
+    "bundle": {
+      "title": "Aksesuar Ekle, Tasarruf Et",
+      "discount": 15,
+      "items": [
+        { "t": "Universal Yağmurluk", "p": 390, "cp": 459 },
+        { "t": "UV Güneş Tülbenti", "p": 255, "cp": 299 },
+        { "t": "Visco Şilte Koruyucu", "p": 340, "cp": 399 },
+        { "t": "Bardak & Telefon Tutacağı", "p": 170, "cp": 199 }
+      ]
+    },
+    "storytelling": {
+      "title": "Neden PRAVA P14?",
+      "blocks": [
+        { "pill": "Bağlantı", "title": "Bebeğinizin yüzünü her an görebilirsiniz" },
+        { "pill": "Hareket", "title": "Her zeminde kayar gibi gider" },
+        { "pill": "Doğumdan İtibaren", "title": "Hastaneden eve, arabadan puset'e" },
+        { "pill": "Pratiklik", "title": "Bir elle kapar, bagaja sığar" }
+      ]
+    },
+    "health_trust": {
+      "title": "Bebeğinizin Sağlığı Tasarımın Temeli",
+      "cards": ["Azo Boyar Madde İçermez", "Fitalat İçermez", "Ağır Metal İçermez", "5 Noktalı Emniyet Kemeri"],
+      "certificates": ["UNITEST", "EKOTEKS", "Sanayi Sicil", "Marka Tescil", "Gümrük & Ticaret Bakanlığı", "Türkiye'de Üretilmiştir"]
+    },
+    "comparison": {
+      "title": "Hızlı Karşılaştırma",
+      "models": ["P14 ★", "Avion P17", "Dream P11", "Pars P09"]
+    },
+    "related": {
+      "title": "Diğer PRAVA Modelleri",
+      "items": [
+        { "t": "Avion P17", "c": "Seyahat", "p": "9.200 TL" },
+        { "t": "Dream Plus P11", "c": "Konfor", "p": "7.800 TL" },
+        { "t": "Pars P09", "c": "Hafif", "p": "5.400 TL" },
+        { "t": "Smart P01", "c": "Ekonomik", "p": "3.900 TL" }
+      ]
+    },
+    "faq": {
+      "title": "P14 Hakkında Sık Sorulanlar",
+      "count": 10,
+      "contact": { "phone": "0 (212) 691 17 71", "email": "pravapuset@gmail.com" }
+    },
+    "sticky_cta": {
+      "product": "PRAVA P14 2026",
+      "price": "10.400 TL"
+    }
+  }
+}

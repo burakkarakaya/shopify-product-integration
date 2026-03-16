@@ -1,0 +1,289 @@
+{
+    "metaobject_definitions": [
+      {
+        "type": "stroller_brake_type",
+        "name": "Fren Tipi",
+        "entries": [
+          { "handle": "tek-nokta", "label": "Tek nokta" },
+          { "handle": "cift-nokta", "label": "Çift nokta" },
+          { "handle": "el-freni", "label": "El freni" }
+        ]
+      },
+      {
+        "type": "stroller_fabric_type",
+        "name": "Kumaş Tipi",
+        "entries": [
+          { "handle": "ekstra-yumusak", "label": "Ekstra yumuşak" },
+          { "handle": "standart", "label": "Standart" },
+          { "handle": "nefes-alabilir-mesh", "label": "Nefes alabilir mesh" },
+          { "handle": "organik-pamuk", "label": "Organik pamuk" },
+          { "handle": "su-itici", "label": "Su itici" }
+        ]
+      },
+      {
+        "type": "stroller_handle_material",
+        "name": "Kol Malzemesi",
+        "entries": [
+          { "handle": "deri", "label": "Deri" },
+          { "handle": "eko-deri", "label": "Eko deri" },
+          { "handle": "plastik", "label": "Plastik" },
+          { "handle": "lastik-kaplamal", "label": "Lastik kaplama" },
+          { "handle": "aluminyum", "label": "Alüminyum" }
+        ]
+      },
+      {
+        "type": "stroller_basket_size",
+        "name": "Sepet Boyutu",
+        "entries": [
+          { "handle": "genis", "label": "Geniş" },
+          { "handle": "orta", "label": "Orta" },
+          { "handle": "kompakt", "label": "Kompakt" }
+        ]
+      },
+      {
+        "type": "stroller_bumper_bar_material",
+        "name": "Ön Bar Malzemesi",
+        "entries": [
+          { "handle": "deri", "label": "Deri" },
+          { "handle": "eko-deri", "label": "Eko deri" },
+          { "handle": "plastik", "label": "Plastik" },
+          { "handle": "krom", "label": "Krom" }
+        ]
+      }
+    ],
+  
+    "metafield_definitions": [
+      {
+        "group": "Güvenlik & Uyum",
+        "fields": [
+          {
+            "namespace": "specs",
+            "key": "age_min_months",
+            "name": "Min. Yaş (ay)",
+            "type": "number_integer",
+            "filterable": true,
+            "filter_widget": "range_slider",
+            "possible_values": [0, 3, 6, 12],
+            "example_value": 0,
+            "note": "0 = doğumdan itibaren"
+          },
+          {
+            "namespace": "specs",
+            "key": "weight_capacity_kg",
+            "name": "Taşıma Kapasitesi (kg)",
+            "type": "number_decimal",
+            "filterable": true,
+            "filter_widget": "range_slider",
+            "possible_values": [9.0, 15.0, 20.0, 22.0, 25.0],
+            "example_value": 15.0
+          },
+          {
+            "namespace": "safety",
+            "key": "harness_points",
+            "name": "Emniyet Kemeri Nokta Sayısı",
+            "type": "number_integer",
+            "filterable": true,
+            "filter_widget": "checkbox",
+            "possible_values": [3, 5],
+            "example_value": 5
+          }
+        ]
+      },
+      {
+        "group": "Teknik Özellikler",
+        "fields": [
+          {
+            "namespace": "specs",
+            "key": "weight_kg",
+            "name": "Ağırlık (kg)",
+            "type": "number_decimal",
+            "filterable": true,
+            "filter_widget": "range_slider",
+            "possible_values": null,
+            "example_value": 6.8,
+            "note": "Serbest giriş, min 3 - max 15 arası validasyon önerilir"
+          },
+          {
+            "namespace": "specs",
+            "key": "folded_dim_cm",
+            "name": "Kapalı Boyut (cm)",
+            "type": "single_line_text",
+            "filterable": false,
+            "filter_widget": null,
+            "possible_values": null,
+            "example_value": "45.5x31x58",
+            "note": "GxDxY formatında gir"
+          },
+          {
+            "namespace": "specs",
+            "key": "brake_type",
+            "name": "Fren Tipi",
+            "type": "metaobject_reference",
+            "metaobject_type": "stroller_brake_type",
+            "filterable": true,
+            "filter_widget": "checkbox",
+            "possible_values": ["Tek nokta", "Çift nokta", "El freni"],
+            "example_value": "Tek nokta"
+          },
+          {
+            "namespace": "wheels",
+            "key": "front_swivel",
+            "name": "360° Döner Ön Teker",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          },
+          {
+            "namespace": "wheels",
+            "key": "front_lockable",
+            "name": "Kilitlenebilir Ön Teker",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          },
+          {
+            "namespace": "wheels",
+            "key": "suspension",
+            "name": "Süspansiyon",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          }
+        ]
+      },
+      {
+        "group": "Konfor & Ergonomi",
+        "fields": [
+          {
+            "namespace": "comfort",
+            "key": "fabric_type",
+            "name": "Kumaş Tipi",
+            "type": "metaobject_reference",
+            "metaobject_type": "stroller_fabric_type",
+            "filterable": true,
+            "filter_widget": "checkbox",
+            "possible_values": ["Ekstra yumuşak", "Standart", "Nefes alabilir mesh", "Organik pamuk", "Su itici"],
+            "example_value": "Ekstra yumuşak"
+          },
+          {
+            "namespace": "comfort",
+            "key": "handle_material",
+            "name": "Kol Malzemesi",
+            "type": "metaobject_reference",
+            "metaobject_type": "stroller_handle_material",
+            "filterable": true,
+            "filter_widget": "checkbox",
+            "possible_values": ["Deri", "Eko deri", "Plastik", "Lastik kaplama", "Alüminyum"],
+            "example_value": "Deri"
+          },
+          {
+            "namespace": "comfort",
+            "key": "handle_ergonomic",
+            "name": "Ergonomik Kol",
+            "type": "boolean",
+            "filterable": false,
+            "filter_widget": null,
+            "possible_values": [true, false],
+            "example_value": true
+          },
+          {
+            "namespace": "comfort",
+            "key": "footrest_adjustable",
+            "name": "Ayarlanabilir Ayak Dayanağı",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          },
+          {
+            "namespace": "comfort",
+            "key": "canopy_full_close",
+            "name": "Tam Kapanır Tente",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          },
+          {
+            "namespace": "comfort",
+            "key": "bumper_bar_material",
+            "name": "Ön Bar Malzemesi",
+            "type": "metaobject_reference",
+            "metaobject_type": "stroller_bumper_bar_material",
+            "filterable": true,
+            "filter_widget": "checkbox",
+            "possible_values": ["Deri", "Eko deri", "Plastik", "Krom"],
+            "example_value": "Deri"
+          },
+          {
+            "namespace": "comfort",
+            "key": "bumper_bar_removable",
+            "name": "Çıkarılabilir Ön Bar",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          },
+          {
+            "namespace": "comfort",
+            "key": "basket_size",
+            "name": "Sepet Boyutu",
+            "type": "metaobject_reference",
+            "metaobject_type": "stroller_basket_size",
+            "filterable": true,
+            "filter_widget": "checkbox",
+            "possible_values": ["Geniş", "Orta", "Kompakt"],
+            "example_value": "Geniş"
+          }
+        ]
+      },
+      {
+        "group": "Aksesuar & Dahil Ürünler",
+        "fields": [
+          {
+            "namespace": "includes",
+            "key": "carry_bag",
+            "name": "Taşıma Çantası Dahil",
+            "type": "boolean",
+            "filterable": true,
+            "filter_widget": "true_false",
+            "possible_values": [true, false],
+            "example_value": true
+          }
+        ]
+      }
+    ],
+  
+    "sample_product": {
+      "title": "Bebek Arabası Örnek Ürün",
+      "metafields": {
+        "specs.age_min_months": 0,
+        "specs.weight_capacity_kg": 15.0,
+        "specs.weight_kg": 6.8,
+        "specs.folded_dim_cm": "45.5x31x58",
+        "specs.brake_type": "Tek nokta",
+        "safety.harness_points": 5,
+        "wheels.front_swivel": true,
+        "wheels.front_lockable": true,
+        "wheels.suspension": true,
+        "comfort.fabric_type": "Ekstra yumuşak",
+        "comfort.handle_material": "Deri",
+        "comfort.handle_ergonomic": true,
+        "comfort.footrest_adjustable": true,
+        "comfort.canopy_full_close": true,
+        "comfort.bumper_bar_material": "Deri",
+        "comfort.bumper_bar_removable": true,
+        "comfort.basket_size": "Geniş",
+        "includes.carry_bag": true
+      }
+    }
+  }

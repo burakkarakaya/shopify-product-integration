@@ -1,0 +1,338 @@
+{
+  "title": "PRAVA P14 2026 Travel Sistem Bebek Arabası",
+  "meta_title": "PRAVA P14 2026 Travel Sistem Bebek Arabası | Güvenli, Hafif, Şık",
+  "description": "PRAVA P14 2026 Travel Sistem Bebek Arabası – Azo boyar madde, fitalat ve ağır metal içermez. 5 noktalı emniyet, çift yönlü, port bebe uyumlu. 1983'ten beri Türkiye'nin güvenilir bebek arabası markası.",
+  "subtitle": "Model: PRAVA-P14-2026 · Türkiye'de Üretilmiştir",
+  "brand": "PRAVA® — Since 1983",
+
+  "technical_specs": {
+    "urun_agirligi": "11,5 kg",
+    "koli_olcusu": "71 × 51,5 × 51 cm",
+    "maks_tasima": "15 kg",
+    "on_tekerlek": "360° Döner + Sabitlenebilir",
+    "emniyet_kemeri": "5 Noktalı",
+    "garanti": "2 Yıl",
+    "sertifikalar": "UNITEST · EKOTEKS"
+  },
+
+  "features_list": [
+    "Çift yönlü puset",
+    "Alüminyum gövde",
+    "Ayarlanabilir itme sapı",
+    "Farklı pozisyon sırt dayanağı",
+    "Tentede güneşlik",
+    "Ekstra dolgulu şilte",
+    "Çift yönlü oturma ünitesi",
+    "Çıkarılabilir ön bar",
+    "5 noktalı emniyet kemeri",
+    "Çıkarılabilir ön ve arka tekerler",
+    "Otomatik kilitleme (katlanınca)",
+    "Port bebe uyumlu oturma",
+    "Port bebe katlanır ayak dayanağı",
+    "Oto koltuğu sertifikalı taşıma",
+    "360° dönüp sabitlenebilen tekerler",
+    "Kolay katlama ve taşıma"
+  ],
+
+  "quick_tags": [
+    "⚖️ 11,5 kg",
+    "👶 0–15 kg taşıma",
+    "↔️ Çift yönlü",
+    "🔒 5 noktalı emniyet",
+    "🔄 360° tekerlek",
+    "✈️ Oto koltuk sertifikalı"
+  ],
+
+  "badges": [
+    "YENİ 2026",
+    "SON STOK",
+    "AZO BOYAR MADDE İÇERMEZ",
+    "2 YIL GARANTİ"
+  ],
+
+  "trust_badges": [
+    "UNITEST Sertifikalı",
+    "Ücretsiz Kargo",
+    "14 Gün İade",
+    "Güvenli Ödeme"
+  ],
+
+  "variants": {
+    "color": [
+      { "name": "BLACK", "value": "#1A1A1A" },
+      { "name": "Gold Punto", "value": "linear-gradient(135deg,#8B6914,#C49A3C)" },
+      { "name": "Black Punto Gri", "value": "linear-gradient(135deg,#555,#999)" },
+      { "name": "Black Punto Siyah", "value": "#2B2420" },
+      { "name": "Gold Siyah", "value": "linear-gradient(135deg,#5C4A1E,#D4A84B)" }
+    ]
+  },
+
+  "modules": {
+    "product_hero": {
+      "id": "product_hero",
+      "name": "Product Hero",
+      "components": ["gallery", "badges", "trust_badges", "title", "price", "variants", "quantity", "buy_buttons", "quick_tags", "accordions"]
+    },
+
+    "accordions": [
+      {
+        "id": "tum_ozellikler",
+        "title": "Tüm Özellikler",
+        "content_type": "list",
+        "items": "features_list"
+      },
+      {
+        "id": "teknik_ozellikler",
+        "title": "Teknik Özellikler",
+        "content_type": "table",
+        "items": "technical_specs"
+      },
+      {
+        "id": "kargo_iade",
+        "title": "Kargo & İade",
+        "content_type": "text",
+        "items": [
+          "✓ Ücretsiz kargo — tüm siparişlerde",
+          "✓ 1–3 iş günü teslimat",
+          "✓ 14 gün iade — orijinal ambalajında",
+          "✓ Kapıda ödeme seçeneği mevcut"
+        ]
+      }
+    ],
+
+    "bundle": {
+      "id": "bundle",
+      "name": "Aksesuar Ekle, Tasarruf Et",
+      "pill": "Birlikte Daha Tam",
+      "subtitle": "P14 ile birlikte alındığında özel fiyat geçerlidir.",
+      "discount_percent": 15,
+      "items": [
+        {
+          "title": "Universal Yağmurluk",
+          "description": "P14 ile uyumlu, şeffaf PVC · Kolay tak-çıkar",
+          "price": 390,
+          "compare_at_price": 459,
+          "icon": "🌧️"
+        },
+        {
+          "title": "UV Güneş Tülbenti",
+          "description": "UPF 50+ · Nefes alır örgü kumaş",
+          "price": 255,
+          "compare_at_price": 299,
+          "icon": "☀️"
+        },
+        {
+          "title": "Visco Şilte Koruyucu",
+          "description": "Memory foam · Yıkanabilir kılıf",
+          "price": 340,
+          "compare_at_price": 399,
+          "icon": "🛏️"
+        },
+        {
+          "title": "Bardak & Telefon Tutacağı",
+          "description": "360° ayarlanabilir · Universal uyum",
+          "price": 170,
+          "compare_at_price": 199,
+          "icon": "☕"
+        }
+      ]
+    },
+
+    "storytelling": {
+      "id": "storytelling",
+      "name": "Neden PRAVA P14?",
+      "pill": "Detaylı İnceleme",
+      "subtitle": "Her ebeveynin aklındaki soruları tasarımın içine gömdük.",
+      "blocks": [
+        {
+          "pill": "Bağlantı",
+          "title": "Bebeğinizin yüzünü her an görebilirsiniz",
+          "description": "Çift yönlü tasarım sayesinde bebeğinizi size dönük taşıyarak göz teması kurabilirsiniz. İki pozisyon arası geçiş saniyeler içinde olur.",
+          "bullets": [
+            "Yenidoğanda anne yüzü görecek şekilde",
+            "6 aydan itibaren dünyayı seyredeceği pozisyon",
+            "Araçsız, kolay geçiş mekanizması"
+          ],
+          "image_alt": "Çift yönlü",
+          "layout": "text_left"
+        },
+        {
+          "pill": "Hareket",
+          "title": "Her zeminde kayar gibi gider",
+          "description": "AVM koridorlarından dar sokaklara. 360° dönen ve sabitlenebilen ön tekerler her koşulda kusursuz manevra sunar.",
+          "highlights": [
+            { "title": "Şehir", "text": "360° serbest mod · Kaldırım aralarında kolaylık" },
+            { "title": "Dış Mekan", "text": "Kilitli mod · Düz hat, güvenli yürüyüş" }
+          ],
+          "image_alt": "360 tekerlek",
+          "layout": "image_left"
+        },
+        {
+          "pill": "Doğumdan İtibaren",
+          "title": "Hastaneden eve, arabadan puset'e",
+          "description": "P14, oto koltuğu sertifikalı port bebe ile tam uyumludur. Bebeğinizi uyandırmadan taşıyabilirsiniz.",
+          "callout": "Port Bebe Uyumluluğu: Oturma ünitesi araçsız olarak port bebe moduna alınır. Oto koltuğu adaptörü dahildir.",
+          "image_alt": "Port bebe",
+          "layout": "text_left"
+        },
+        {
+          "pill": "Pratiklik",
+          "title": "Bir elle kapar, bagaja sığar",
+          "description": "Tek hareket mekanizması katlandığı anda otomatik kilitlenir. Açılmaz, devrilmez.",
+          "stats": [
+            { "value": "~3 sn", "label": "Katlama süresi" },
+            { "value": "11,5 kg", "label": "Ürün ağırlığı" },
+            { "value": "5 renk", "label": "Renk seçeneği" }
+          ],
+          "image_alt": "Katlama",
+          "layout": "image_left"
+        }
+      ]
+    },
+
+    "health_trust": {
+      "id": "health_trust",
+      "name": "Bebeğinizin Sağlığı Tasarımın Temeli",
+      "pill": "Ebeveyn Güvencesi",
+      "subtitle": "PRAVA, 1983'ten bu yana çocuk güvenliğini her şeyin önünde tutuyor. P14, bağımsız laboratuvar testlerinden geçmiştir.",
+      "cards": [
+        {
+          "title": "Azo Boyar Madde İçermez",
+          "description": "Azo boyalar bünyesinde kanserojen aromatik aminler barındırır. P14'teki tüm kumaşlar ve boyalar bu maddelerden arındırılmıştır. EKOTEKS bağımsız test raporu mevcuttur."
+        },
+        {
+          "title": "Fitalat İçermez",
+          "description": "Fitalatlar hormon sistemini bozucu etkileri nedeniyle bebek ürünlerinde yasaktır. P14'teki tüm plastik bileşenler fitalat içermez; UNITEST belgesi mevcuttur."
+        },
+        {
+          "title": "Ağır Metal İçermez",
+          "description": "Kurşun, kadmiyum ve krom gibi ağır metaller ciddi risk oluşturur. P14'ün boyaları ve yüzey kaplamaları ağır metal testini geçmiştir, uluslararası standartları karşılar."
+        },
+        {
+          "title": "5 Noktalı Emniyet Kemeri",
+          "description": "Omuz, bel ve kasık noktalarından sabitleyerek bebeğin pozisyonunu korur. Hızlı toka sistemi tek elle takılır. Omuz pedleri hassas cilde karşı ekstra koruma sağlar."
+        }
+      ],
+      "certificates": [
+        "UNITEST",
+        "EKOTEKS",
+        "Sanayi Sicil",
+        "Marka Tescil",
+        "Gümrük & Ticaret Bakanlığı",
+        "Türkiye'de Üretilmiştir"
+      ]
+    },
+
+    "comparison": {
+      "id": "comparison",
+      "name": "Hızlı Karşılaştırma",
+      "pill": "Model Seçimi",
+      "subtitle": "PRAVA serisindeki diğer modellerle P14'ü karşılaştırın.",
+      "current_product": "P14",
+      "models": ["P14 ★", "Avion P17", "Dream P11", "Pars P09"],
+      "rows": [
+        { "feature": "Fiyat", "P14": "10.400 TL", "Avion P17": "9.200 TL", "Dream P11": "7.800 TL", "Pars P09": "5.400 TL" },
+        { "feature": "Çift Yönlü", "P14": true, "Avion P17": true, "Dream P11": true, "Pars P09": false },
+        { "feature": "Port Bebe Uyumlu", "P14": true, "Avion P17": "✓ (Travel)", "Dream P11": false, "Pars P09": false },
+        { "feature": "Alüminyum Gövde", "P14": true, "Avion P17": true, "Dream P11": false, "Pars P09": true },
+        { "feature": "360° Tekerlek", "P14": true, "Avion P17": true, "Dream P11": true, "Pars P09": false },
+        { "feature": "5 Noktalı Emniyet", "P14": true, "Avion P17": true, "Dream P11": true, "Pars P09": true },
+        { "feature": "Oto Koltuk Sertifikası", "P14": true, "Avion P17": false, "Dream P11": false, "Pars P09": false },
+        { "feature": "Ürün Ağırlığı", "P14": "11,5 kg", "Avion P17": "11,5 kg", "Dream P11": "—", "Pars P09": "5,9 kg" },
+        { "feature": "Önerilen Profil", "P14": "Tam donanım", "Avion P17": "Seyahat odaklı", "Dream P11": "Geniş hacim", "Pars P09": "Ultra hafif" }
+      ]
+    },
+
+    "related_products": {
+      "id": "related_products",
+      "name": "Diğer PRAVA Modelleri",
+      "pill": "Serimizden",
+      "items": [
+        {
+          "category": "Seyahat",
+          "title": "Avion P17",
+          "description": "Kompakt, hafif, şehir içi ideal.",
+          "price": "9.200 TL"
+        },
+        {
+          "category": "Konfor",
+          "title": "Dream Plus P11",
+          "description": "Geniş hacim, süspansiyon, mama tablası.",
+          "price": "7.800 TL"
+        },
+        {
+          "category": "Hafif",
+          "title": "Pars P09",
+          "description": "Sadece 5,9 kg. Manevracı, yüksek performans.",
+          "price": "5.400 TL"
+        },
+        {
+          "category": "Ekonomik",
+          "title": "Smart P01",
+          "description": "Günlük kullanım için akıllı seçim.",
+          "price": "3.900 TL"
+        }
+      ]
+    },
+
+    "faq": {
+      "id": "faq",
+      "name": "P14 Hakkında Sık Sorulanlar",
+      "pill": "Aklınızdaki Sorular",
+      "subtitle": "Bir ebeveyn olarak aklınıza gelebilecek her soruya yanıt hazırladık.",
+      "contact_title": "Başka sorunuz mu var?",
+      "contact_subtitle": "Uzmanlarımız yardımcı olmaktan mutluluk duyar.",
+      "phone": "0 (212) 691 17 71",
+      "email": "pravapuset@gmail.com",
+      "items": [
+        {
+          "question": "Hangi yaştan hangi yaşa kadar kullanabilirim?",
+          "answer": "P14 doğumdan itibaren kullanılabilir. Port bebe modu ile yenidoğan dönemini destekler; oturma ünitesi olarak ise 15 kg kapasitesine ulaşana kadar (genellikle 3–4 yaş) kullanılabilir. Tek ürün, bebeğinizin ilk yıllarının tamamına eşlik eder."
+        },
+        {
+          "question": "Port bebe adaptörü ürünle birlikte mi geliyor?",
+          "answer": "Evet. Oturma ünitesi araçsız olarak port bebe moduna alınabilir. PRAVA marka port bebeyle tam uyumludur; oto koltuğu adaptörü kutuda yer alır. Üçüncü parti markalar için uyumluluğu önceden kontrol etmenizi öneririz."
+        },
+        {
+          "question": "Şilte ve kumaşlar yıkanabilir mi?",
+          "answer": "Evet. Ekstra dolgulu şilte ve koltuk kılıfları çıkarılabilir tasarıma sahiptir. 30°C'de nazik yıkama programıyla makinede yıkanabilir. Yüksek sıcaklık ve kurutma makinesi önerilmez."
+        },
+        {
+          "question": "Tekerlekler bozuk kaldırımda nasıl performans gösterir?",
+          "answer": "P14 kentsel kullanım için tasarlanmıştır. AVM zemini, parke kaldırım ve düzgün yüzeylerde sorunsuz çalışır. Kaba arazi veya çakıl patika için süspansiyonlu Dream Plus P11'i öneririz."
+        },
+        {
+          "question": "Araç bagajına sığar mı?",
+          "answer": "Katlandığında 71 × 51,5 × 51 cm'dir. B segment araçlarda sıkışık sığarken C ve üzeri segment araçlarda (Passat, Corolla, Duster vb.) rahatlıkla taşınır. Tekerlekler çıkarılabilir olduğundan dar bagajlarda ek alan kazanılabilir."
+        },
+        {
+          "question": "Garanti kapsamı nedir?",
+          "answer": "P14 2 yıl üretici garantisi kapsamındadır. Üretim kaynaklı malzeme ve işçilik hataları ücretsiz onarılır veya değiştirilir. Kazara meydana gelen fiziksel hasar ve normal yıpranma garanti dışındadır."
+        },
+        {
+          "question": "Azo boyar madde, fitalat ve ağır metal testleri resmi midir?",
+          "answer": "Evet. Tüm testler UNITEST ve EKOTEKS gibi bağımsız akredite laboratuvarlarca gerçekleştirilmiş; resmi raporlar mevcuttur. Sertifika belgelerini görmek için müşteri hizmetlerimizden talep edebilirsiniz."
+        },
+        {
+          "question": "Uçak yolculuklarında kabin bagajına alabilir miyim?",
+          "answer": "P14'ün katlanmış boyutları kabin bagaj sınırlarını aşmaktadır; check-in edilmesi gerekir. Çoğu havayolu bebek arabasını ücretsiz taşır. Kabin uyumlu kompakt model için Avion P17'yi inceleyebilirsiniz."
+        },
+        {
+          "question": "İade koşulları nelerdir?",
+          "answer": "Teslimattan itibaren 14 gün içinde, ürün kullanılmamış ve orijinal ambalajında olmak koşuluyla iade kabul edilmektedir. Hasarlı veya eksik gelen ürünlerde kargo ücreti tarafımızca karşılanır."
+        }
+      ]
+    },
+
+    "sticky_cta": {
+      "id": "sticky_cta",
+      "name": "Sticky CTA",
+      "product_name": "PRAVA P14 2026",
+      "price": "10.400 TL",
+      "buttons": [
+        { "label": "Karşılaştır", "action": "scroll_to_section", "target": "ozellikler" },
+        { "label": "Sepete Ekle →", "action": "add_to_cart" }
+      ]
+    }
+  }
+}
